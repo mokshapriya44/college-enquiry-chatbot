@@ -1,5 +1,4 @@
 const db = require("../db");
-
 async function getCourses(req, res) {
     try {
         const [rows] = await db.query(

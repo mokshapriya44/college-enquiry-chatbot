@@ -37,7 +37,6 @@ async function loginAdmin(req, res) {
                 email: admin.email,
                 role: "admin"
                 }
-
         });
     } catch (error) {
         console.error("Admin login error:", error);

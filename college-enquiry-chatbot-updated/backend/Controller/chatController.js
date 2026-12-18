@@ -91,7 +91,6 @@
 
 
 const db = require("../db");
-
 // SASI College name variations
 const sasiAliases = [
     "sasi",
@@ -382,9 +381,4 @@ async function deleteChatHistory(req, res) {
         });
     }
 }
-
-module.exports = {
-    sendMessage,
-    getChatHistory,
-    deleteChatHistory
-};
+module.exports = { sendMessage, getChatHistory, deleteChatHistory };

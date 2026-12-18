@@ -99,7 +99,7 @@ export default function EnquiryForm() {
                 </button>
             </form>
             <aside className="enquiry-promo">
-                <img src="https://media.istockphoto.com/id/1463013729/photo/online-registration-form-for-modish-form-filling.jpg?s=612x612&w=0&k=20&c=Fnx06haU4IHYLcRpy9Po_TBknvBqVjicGuUWkGu8e6Y=" />
+                <img src="https://www.qmul.ac.uk/registry-services/media/arcs/images/pexels-buro-millennial-636760-1438072.jpg" alt="Student completing a college enquiry form" />
                 <div className="enquiry-promo-copy">
                     <span>ADMISSIONS SUPPORT</span>
                     <h2>We'll get back to you soon.</h2>
